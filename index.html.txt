@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appalachian Property Pros | North Central West Virginia</title>
+<meta name="description" content="Professional property repair, remodeling, and construction services in Clarksburg, Bridgeport, Fairmont, Morgantown and North Central West Virginia.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Montserrat',sans-serif;background:#0d0d0d;color:white;}
+header{background:linear-gradient(180deg,#000,#1a1a1a);border-bottom:4px solid #f5b400;}
+nav{display:flex;justify-content:center;gap:30px;padding:20px;}
+nav a{color:#f5b400;text-decoration:none;font-weight:600;}
+nav a:hover{color:#ffcc33;}
+.hero{text-align:center;padding:80px 20px;}
+.hero h1{font-size:2.8rem;color:#f5b400;}
+.hero p{margin-top:20px;color:#ccc;font-size:1.2rem;}
+.btn{display:inline-block;margin:15px;padding:16px 32px;background:#f5b400;color:black;text-decoration:none;font-weight:700;border-radius:6px;}
+.section{padding:80px 20px;text-align:center;}
+.dark{background:#161616;}
+.services{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:50px;}
+.card{background:#111;padding:40px;width:320px;border:2px solid #f5b400;border-radius:10px;}
+footer{background:black;padding:30px;text-align:center;color:#aaa;border-top:4px solid #f5b400;}
+@media(max-width:768px){.services{flex-direction:column;align-items:center;}}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="projects.html">Projects</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>North Central West Virginia’s Trusted Property Repair & Construction Experts</h1>
+<p>Serving Clarksburg, Bridgeport, Fairmont, Morgantown and surrounding communities.</p>
+<a href="tel:13049042058" class="btn">Call Scott – 304-904-2058</a>
+<a href="tel:13046213838" class="btn">Call Ross – 304-621-3838</a>
+</div>
+</header>
+
+<section class="section">
+<h2>Our Core Services</h2>
+<div class="services">
+<div class="card">
+<h3>Property Repairs</h3>
+<p>Structural repairs, equipment work, maintenance, and dependable solutions for residential and commercial properties.</p>
+</div>
+<div class="card">
+<h3>Home Improvements</h3>
+<p>Kitchen remodeling, bathroom renovations, flooring, decks, siding, and property upgrades that add long-term value.</p>
+</div>
+<div class="card">
+<h3>Construction</h3>
+<p>Garages, additions, pole buildings, excavation, and full-scale construction projects built with precision.</p>
+</div>
+</div>
+</section>
+
+<section class="section dark">
+<h2>Why Choose Appalachian Property Pros?</h2>
+<p>Locally owned. Experienced professionals. Reliable timelines. Built on integrity and craftsmanship.</p>
+</section>
+
+<footer>
+© 2026 Appalachian Property Pros | Serving North Central West Virginia
+</footer>
+
+</body>
+</html>

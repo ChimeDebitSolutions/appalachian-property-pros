@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>About Us | Appalachian Property Pros</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Montserrat',sans-serif;background:#0d0d0d;color:white;margin:0;}
+nav{display:flex;justify-content:center;gap:30px;padding:20px;background:black;}
+nav a{color:#f5b400;text-decoration:none;}
+.section{padding:80px 20px;max-width:900px;margin:auto;}
+h1{color:#f5b400;}
+footer{background:black;padding:30px;text-align:center;color:#aaa;border-top:4px solid #f5b400;}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="projects.html">Projects</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="section">
+<h1>About Appalachian Property Pros</h1>
+<p>Appalachian Property Pros was founded to provide reliable, skilled craftsmanship throughout North Central West Virginia.</p>
+<p>With hands-on experience in property repair, remodeling, and heavy-duty construction, our team is committed to quality work, honest pricing, and dependable timelines.</p>
+<p>We proudly serve homeowners and businesses across Clarksburg, Bridgeport, Fairmont, and Morgantown.</p>
+</div>
+
+<footer>
+© 2026 Appalachian Property Pros
+</footer>
+
+</body>
+</html>
